@@ -56,16 +56,9 @@ label{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 17px;
 }
-#ارسال{
-    background-color: blueviolet;
-    font-weight: bold;
-}
-#ارسال:hover{
-    background-color: rgb(0, 95, 139);
-    padding: 10px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: larger;
-}
+
+
+
 #linkedin{
     text-decoration:unset;
     color: black;
